@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px; /* diminui altura */
+  object-fit: cover; /* imagem não fica esticada */
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #333;
+}
+
+.produtos {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  display: inline-block;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  vertical-align: top;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+button {
+  background-color: #a3670c;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e7bb68;
+}
+
+.carrinho {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#total {
+  font-weight: bold;
+  color: #000000;
+}
+
+.card {
+  overflow: visible; /* MUITO importante */
+  position: relative;
+}
+
+.card img {
+  transition: transform 0.3s ease;
+  z-index: 1;
+  position: relative;
+}
+
+.card:hover img {
+  transform: scale(1.3); /* aumenta mais */
+  z-index: 10;
+}
+
+.finalizar {
+  background-color: #a3670c;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 10%;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.finalizar:hover {
+  background-color: #e6cc7a;
+}
+
+.limpar {
+  background-color: #a3670c;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 10%;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.limpar:hover {
+  background-color: #e6cc7a;
+}
+
+.rodape {
+  background: #a3670c;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+.rodape p {
+  margin: 5px 0;
+}
+
+

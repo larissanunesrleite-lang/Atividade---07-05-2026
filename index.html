@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Acessórios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+      <div class="banner">
+  <img src="baner-2.png" alt="Banner do catálogo de produtos">
+      </div>
+  
+  <div class="produtos">
+    <div id="listaProdutos"></div>
+  </div>
+
+   <div class="card">
+            <img src="bracelete.png" alt="bracelete">
+            <h3>Bracelete</h3>
+            <p>Bracelete Nature em Ouro Amarelo 18k</p>
+            <p>R$ 900,00</p>
+            <button onclick="adicionar('Bracelete', 900.00,'bracelete.png','Bracelete Nature em Ouro Amarelo 18k')">
+                Adicionar
+            </button>
+        </div>
+
+    <div class="card">
+          <img src="brincoazul.png" alt="brinco azul">
+          <h3>Brinco Life Gota Azuis</h3>
+          <p>Brinco Life Gota Azuis</p>
+          <p>R$ 430,00</p>
+          <button onclick="adicionar('Brinco Life Gota Azuis', 430.00, 'brinco azul.png', 'Brinco Life Gota Azuis')">
+            Adicionar
+          </button>
+    </div>
+
+     <div class="card">
+          <img src="colar.png" alt="colar">
+          <h3>Colar Life Amuleto Infinito</h3>
+          <p>Colar Life Amuleto Infinito em Prata 925 com Banho de Ouro Amarelo 18k, 40cm</p>
+          <p>R$ 630,00</p>
+          <button onclick="adicionar('Colar Life Amuleto Infinito', 630.00, 'colar.png', 'Colar Life Amuleto Infinito em Prata 925 com Banho de Ouro Amarelo 18k, 40cm')">
+            Adicionar
+          </button>
+    </div>
+
+     <div class="card">
+          <img src="pulseira.png" alt="pulseira">
+          <h3>Pulseira Life Infinity</h3>
+          <p>Pulseira Life Infinity em Prata 925 com Banho de Ouro Amarelo 18k com Pedras Incolores</p>
+          <p>R$ 990,00</p>
+          <button onclick="adicionar('Pulseira life Infinity', 990.00, 'pulseira.png', 'Pulseira Life Infinity em Prata 925 com Banho de Ouro Amarelo 18k com Pedras Incolores')">
+            Adicionar
+          </button>
+    </div>
+
+     <div class="card">
+          <img src="pulseiraourobranco.png" alt="pulseira ouro branco">
+          <h3>Pulseira Orla</h3>
+          <p>Pulseira Orla em Ouro Amarelo 18k com Pérola</p>
+          <p>R$ 1750,00</p>
+          <button onclick="adicionar('Pulseira Orla', 1750.00, 'pulseira ouro branco.png', 'Pulseira Orla em Ouro Amarelo 18k com Pérola')">
+            Adicionar
+          </button>
+    </div>
+
+     <div class="card">
+          <img src="brincos.png" alt="brincos">
+          <h3>Brinco Vivara </h3>
+          <p>Brinco Vivara em Ouro Amarelo 18k com Diamantes</p>
+          <p>R$ 4750,00</p>
+          <button onclick="adicionar('Brinco Vivara', 4750.00, 'brincos.png', 'Brinco Vivara em Ouro Amarelo 18k com Diamantes')">
+            Adicionar
+          </button>
+    </div>
+
+
+
+  <div class="carrinho">
+    <h2>Carrinho</h2>
+    <div id="carrinho"></div>
+    <h3>Total: R$ <span id="total">0,00</span></h3>
+    
+  <button class="finalizar" onclick="finalizarCompra()">
+  Finalizar Compra
+</button>
+
+<button class="limpar" onclick="limpar()">Limpar</button>
+    
+
+</div>
+
+<footer class="rodape">
+  <p>© 2026 - Larissa Nunes Acessórios</p>
+  <p>Contato: (11) 99999-9999</p>
+  <p>Instagram: @LarissaAcessórios</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
